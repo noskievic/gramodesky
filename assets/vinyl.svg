@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <circle cx="200" cy="200" r="198" fill="#1b1814" stroke="#3a342b" stroke-width="2"/>
+  <circle cx="200" cy="200" r="72" fill="none" stroke="#2c2720" stroke-width="2.2"/><circle cx="200" cy="200" r="78" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="84" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="90" fill="none" stroke="#2c2720" stroke-width="2.2"/><circle cx="200" cy="200" r="96" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="102" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="108" fill="none" stroke="#2c2720" stroke-width="2.2"/><circle cx="200" cy="200" r="114" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="120" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="126" fill="none" stroke="#2c2720" stroke-width="2.2"/><circle cx="200" cy="200" r="132" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="138" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="144" fill="none" stroke="#2c2720" stroke-width="2.2"/><circle cx="200" cy="200" r="150" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="156" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="162" fill="none" stroke="#2c2720" stroke-width="2.2"/><circle cx="200" cy="200" r="168" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="174" fill="none" stroke="#2c2720" stroke-width="1.4"/><circle cx="200" cy="200" r="180" fill="none" stroke="#2c2720" stroke-width="2.2"/><circle cx="200" cy="200" r="186" fill="none" stroke="#2c2720" stroke-width="1.4"/>
+  <path d="M200 200 L200 4 A196 196 0 0 1 338 62 Z" fill="#fff" fill-opacity=".05"/>
+  <path d="M200 200 L200 396 A196 196 0 0 1 62 338 Z" fill="#fff" fill-opacity=".05"/>
+  <circle cx="200" cy="200" r="66" fill="#b87a1c"/>
+  <circle cx="200" cy="200" r="63" fill="#e8a33d"/>
+  <circle cx="200" cy="200" r="48" fill="none" stroke="#b87a1c" stroke-width="1.5" stroke-dasharray="3 5"/>
+  <text x="200" y="196" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#1a1405">GRAMODESKY</text>
+  <text x="200" y="214" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#1a1405" letter-spacing="2">33⅓ RPM · STEREO</text>
+  <circle cx="200" cy="200" r="6" fill="#14120f"/>
+</svg>

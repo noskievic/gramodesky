@@ -120,3 +120,13 @@ tr.now td { color:var(--acc); background:#2a2216; }
   .playbtn { width:34px; height:34px; font-size:.85rem; }
   table.view .play { width:2.8rem; }
 }
+
+/* ---------- přihlašovací stránka: gramodeska na pozadí ---------- */
+body.login { min-height:100vh; overflow:hidden; position:relative; }
+body.login::before { content:""; position:fixed; z-index:0; width:min(120vmin, 900px); aspect-ratio:1; left:50%; top:50%; margin:calc(min(120vmin, 900px) / -2) 0 0 calc(min(120vmin, 900px) / -2);
+  background:url("vinyl.svg") center / contain no-repeat; opacity:.55; filter:drop-shadow(0 20px 60px rgba(0,0,0,.7)); animation:spin 24s linear infinite; }
+body.login::after { content:""; position:fixed; inset:0; z-index:0; background:radial-gradient(circle at center, transparent 35%, var(--bg) 95%); pointer-events:none; }
+body.login .top, body.login main { position:relative; z-index:1; }
+body.login .card.narrow { background:rgba(30,27,23,.82); backdrop-filter:blur(6px); box-shadow:0 10px 40px rgba(0,0,0,.6); }
+@keyframes spin { to { transform:rotate(360deg); } }
+@media (prefers-reduced-motion:reduce) { body.login::before { animation:none; } }

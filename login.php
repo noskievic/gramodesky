@@ -40,7 +40,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-page_head('Přihlášení');
+page_head('Přihlášení', 'login');
 ?>
 <form method="post" class="card narrow">
   <h1>Přihlášení</h1>
